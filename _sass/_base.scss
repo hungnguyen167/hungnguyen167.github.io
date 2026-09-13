@@ -1305,3 +1305,522 @@ ninja-keys::part(ninja-input-wrapper) {
   background-color: var(--global-theme-color);
   color: var(--global-text-color);
 }
+
+/*******************************************************************************
+ * Light redesign overrides (warm off-white + indigo)
+ * Inter for UI, Source Serif 4 for article body text.
+ * Scoped, additive rules appended last — earlier theme rules stay the baseline.
+ ******************************************************************************/
+
+// Base typography
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-ui;
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: $font-ui;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+::selection {
+  background-color: rgba($indigo-color, 0.18);
+}
+
+// Navigation
+
+.navbar {
+  background-color: var(--global-navbar-bg-color);
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  opacity: 1;
+}
+
+.navbar.navbar-light .navbar-brand {
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.navbar.navbar-light .navbar-nav .nav-item .nav-link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  border-radius: 8px;
+  padding: 0.45rem 0.7rem;
+  margin: 0 0.1rem;
+
+  &:hover {
+    color: var(--global-theme-color);
+    background-color: rgba($indigo-color, 0.07);
+    text-decoration: none;
+  }
+}
+
+.navbar.navbar-light .navbar-nav .nav-item.active > .nav-link {
+  background-color: transparent;
+  font-weight: 600;
+
+  &:hover {
+    color: var(--global-theme-color);
+    background-color: rgba($indigo-color, 0.07);
+  }
+}
+
+#search-toggle {
+  border-radius: 8px;
+  padding: 0.35rem 0.55rem;
+  margin-left: 0.15rem;
+
+  .nav-link {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--global-text-color-light);
+  }
+
+  &:hover {
+    background-color: rgba($indigo-color, 0.07);
+
+    .nav-link {
+      color: var(--global-theme-color);
+    }
+  }
+}
+
+// Footer — responsive: on short/narrow screens drop the fixed footer into the
+// document flow so it can never cover content without leaving excessive blank space.
+
+footer.fixed-bottom a:hover {
+  color: var(--global-theme-color);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+// The fixed footer reserves 70px of body padding-bottom. Once its single line of text
+// wraps on narrow viewports the footer grows taller than 70px and would overlap the
+// last content. On narrow/short viewports, place it in flow and remove the now-unneeded
+// bottom padding so no blank gap is left behind.
+@media (max-height: 600px), (max-width: 576px) {
+  footer.fixed-bottom {
+    position: static !important;
+    margin-top: 2rem;
+  }
+
+  body {
+    padding-bottom: 0;
+  }
+}
+
+// Post titles — robust wrapping at 320px
+
+.post-title,
+.post-list li h3 {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-word;
+  hyphens: auto;
+}
+
+// Prevent horizontal overflow on mobile for code, tables, and long content
+
+.post-content pre,
+.post-content figure.highlight,
+.post-content .highlight {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+// Wide tables become their own scroll container instead of stretching the page.
+.post-content table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.post-content code:not(pre code) {
+  white-space: normal;
+  word-break: break-word;
+}
+
+// Keep inline .btn links intact (not clipped or force-wrapped by the overflow rules)
+.post-content .btn {
+  overflow: visible;
+  white-space: nowrap;
+}
+
+// Blog list
+
+.header-bar {
+  h1 {
+    font-size: 3.25rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+}
+
+.post-list {
+  li {
+    h3 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+
+      a {
+        color: var(--global-text-color);
+        text-decoration: none;
+
+        &:hover {
+          color: var(--global-theme-color);
+          text-decoration: underline;
+          text-decoration-thickness: 1px;
+          text-underline-offset: 4px;
+        }
+      }
+    }
+
+    p:not(.post-meta):not(.post-tags) {
+      color: var(--global-text-color-light);
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 0.75rem;
+    }
+  }
+}
+
+// Tag pills
+
+.post .post-tags a,
+.post-list li .post-tags a {
+  display: inline-block;
+  font-family: $font-ui;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  color: var(--global-tag-text-color);
+  background-color: var(--global-tag-bg-color);
+  border: 1px solid var(--global-tag-border-color);
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  margin: 0.15rem 0.25rem 0.15rem 0;
+  text-decoration: none;
+
+  i {
+    font-size: 0.7rem;
+    margin-right: 0.2rem;
+  }
+
+  &:hover {
+    color: var(--global-tag-text-color);
+    background-color: var(--global-tag-bg-color-hover);
+    border-color: var(--global-tag-border-color-hover);
+    text-decoration: none;
+  }
+}
+
+// Cards — base styles (no hover lift on generic/noninteractive cards)
+
+.card {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba($ink-color, 0.04);
+  transition: box-shadow 0.2s ease;
+}
+
+// Polished hover lift only for intended interactive cards
+
+.projects .card,
+.featured-posts .card {
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 10px 24px rgba($ink-color, 0.08);
+    transform: translateY(-2px);
+  }
+}
+
+// Pagination
+
+.pagination .page-item .page-link {
+  border-radius: 8px;
+
+  &:hover {
+    color: var(--global-theme-color);
+  }
+}
+
+.pagination .page-item.active .page-link {
+  border-radius: 8px;
+}
+
+// Article reading column (editorial serif, scoped to post content only)
+
+.post-content {
+  font-family: $font-serif;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  max-width: 43.75rem;
+  overflow-wrap: break-word;
+
+  p {
+    margin-bottom: 1.25rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: $font-ui;
+    letter-spacing: -0.01em;
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-color: rgba($indigo-color, 0.35);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+
+    &:hover {
+      text-decoration-color: currentColor;
+    }
+  }
+
+  blockquote {
+    font-family: $font-serif;
+    border-left-width: 3px;
+    background-color: rgba($ink-color, 0.03);
+    border-radius: 0 8px 8px 0;
+
+    p {
+      margin-bottom: 0.5rem;
+    }
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  :not(pre) > code {
+    font-size: 0.875em;
+    padding: 0.15rem 0.4rem;
+    border-radius: 6px;
+  }
+
+  pre {
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 10px;
+  }
+
+  figure.highlight {
+    border: 1px solid var(--global-divider-color);
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+  }
+
+  table {
+    width: 100%;
+    margin: 1.5rem 0;
+    font-family: $font-ui;
+    font-size: 0.95rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 10px;
+
+    th {
+      font-weight: 600;
+      text-align: left;
+      background-color: rgba($indigo-color, 0.04);
+      border-bottom: 1px solid var(--global-divider-color);
+    }
+
+    td {
+      border-bottom: 1px solid var(--global-divider-color);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+  }
+}
+
+// Accessibility
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/*******************************************************************************
+ * Profile and research repository cards
+ ******************************************************************************/
+
+.profile {
+  .profile-image {
+    display: block;
+    width: 100%;
+    max-width: 18rem;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 0.75rem;
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+
+  &:hover .profile-image {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba($ink-color, 0.12);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .profile.float-right,
+  .profile.float-left {
+    float: none !important;
+    margin: 0 auto 1.5rem;
+    text-align: center;
+  }
+
+  .profile .profile-image {
+    margin: 0 auto;
+  }
+
+  .profile .more-info p {
+    display: block;
+  }
+}
+
+.repository-intro,
+.project-intro {
+  max-width: 46rem;
+  color: var(--global-text-color-light);
+  font-size: 1.05rem;
+}
+
+.repository-grid,
+.research-project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.repository-card,
+.research-project-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 15rem;
+  padding: 1.5rem;
+  background-color: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.9rem;
+  box-shadow: 0 1px 2px rgba($ink-color, 0.04);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba($ink-color, 0.1);
+  }
+
+  h2 {
+    margin-top: 0.65rem;
+    margin-bottom: 0.65rem;
+    font-size: 1.45rem;
+  }
+
+  p {
+    flex: 1;
+    margin-bottom: 0;
+    color: var(--global-text-color-light);
+  }
+
+  .research-project-meta {
+    flex: 0 0 auto;
+    margin-bottom: 0.75rem;
+    color: var(--global-text-color);
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+}
+
+.repository-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--global-theme-color);
+
+  .fa-github {
+    font-size: 1.35rem;
+  }
+}
+
+.repository-card-kicker {
+  color: var(--global-theme-color);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.repository-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  align-self: flex-start;
+  margin-top: 1.25rem;
+  color: var(--global-theme-color);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    color: var(--global-hover-color);
+    text-decoration: underline;
+    text-underline-offset: 0.2rem;
+  }
+}

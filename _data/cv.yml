@@ -1,147 +1,185 @@
 - title: General Information
   type: map
   contents:
-    - name: Full Name
-      value: Dr. Hung Hoang-Viet Nguyen
-    - name: Current Position
+    - name: Full name
+      value: Dr. Hung Hoang Viet Nguyen (Hung H. V. Nguyen)
+    - name: Current role
       value: Postdoctoral Researcher, Deutsches Institut für Erwachsenenbildung (DIE)
     - name: Location
       value: Bergisch Gladbach, Germany
+    - name: Institute email
+      value: '<a href="mailto:hung.nguyen@die-bonn.de">hung.nguyen@die-bonn.de</a>'
+    - name: Professional email
+      value: '<a href="mailto:hunghvnguyen@gmail.com">hunghvnguyen@gmail.com</a>'
+    - name: ORCID
+      value: '<a href="https://orcid.org/0000-0001-9496-6217">0000-0001-9496-6217</a>'
+    - name: GitHub
+      value: '<a href="https://github.com/hungnguyen167">hungnguyen167</a>'
+    - name: Google Scholar
+      value: '<a href="https://scholar.google.com/citations?user=--FOMsQAAAAJ&hl=en&authuser=1">Hung H. V. Nguyen</a>'
     - name: Languages
       value: Vietnamese (native), English (C2), German (B1)
 
-- title: Education
-  type: time_table
+- title: Research Profile
+  type: list
   contents:
-    - title: Doctor of Philosophy, Political Science
-      institution: University of Bremen / Bremen International Graduate School of Social Sciences (BIGSSS), Germany
-      year: 2019 – 2025
-      description:
-        - "Thesis: <em>Party Positioning Space: A Comprehensive Framework for Understanding Multidimensional Policy-Making Dynamics</em>"
-        - title: Supervisors
-          contents:
-            - Prof. Dr. Philip Manow (University of Siegen)
-            - Dr. Nate Breznau (Deutsches Institut für Erwachsenenbildung)
-            - Asst. Prof. Dr. Stefan Müller (University College Dublin)
-        - title: Examiners
-          contents:
-            - Prof. Dr. Sebastian Haunss (SOCIUM, University of Bremen)
-            - Prof. Dr. Sophia Hunger (SOCIUM, University of Bremen)
-            - Asst. Prof. Dr. Hauke Licht (University of Innsbruck)
-    - title: M.A./M.Sc., European Studies (Dual Degree, 120 ECTS)
-      institution: Europa Universität Flensburg (Germany) &amp; University of Southern Denmark (Denmark)
-      year: 2016 – 2018
-      description:
-        - "Thesis: <em>Export- or consumption-led growth: A statistical analysis of how much the government orientation matters</em>"
-        - "Thesis grade: 1.3 (German system). Overall grade: 1.6 (German system)"
-        - title: Supervisors
-          contents:
-            - Prof. Dr. Ulrich Glassmann (Europa Universität Flensburg)
-            - Prof. Dr. Gerd Grözinger (Europa Universität Flensburg)
-    - title: B.A., International Relations (Major in International Economics)
-      institution: Ho Chi Minh City University of Social Sciences and Humanities (USSH), Vietnam
-      year: 2011 – 2015
-      description:
-        - "Final grade: 8.02/10 (Very good)"
+    - Computational social scientist working at the intersection of political methodology, NLP/LLM-based text analysis, metascience, and reproducible research infrastructure.
+    - Research focuses on developing and evaluating computational methods for extracting valid, interpretable, and robust evidence from complex political and social text data, including institutional texts and social media corpora.
+    - Particular expertise in Transformer-based NLP, cross-domain model evaluation, synthetic and generative AI workflows, and benchmarking computational models for social science research.
 
 - title: Academic Employment
   type: time_table
   contents:
     - title: Postdoctoral Researcher
-      institution: Deutsches Institut für Erwachsenenbildung (DIE), Bonn, Germany
+      institution: Deutsches Institut für Erwachsenenbildung (DIE), Germany
       year: 11/2024 – present
       description:
-        - DFG-funded META-REP scientific program. Project relocated from Uni Bremen with PI Dr. Nate Breznau.
-        - "Co-author of a contribution to the accepted special issue \"The Role of Multiverse Analysis in Statistical Modelling and Applications\" in <em>Advances in Statistical Analysis (AStA)</em> (2026)."
-        - Two journal articles accepted in <em>Advances in Methods and Practices in Psychological Science</em> and <em>Political Science Research and Methods</em>.
-    - title: Postdoctoral Researcher
+        - DFG-funded META-REP scientific program; the project moved with the principal investigator from the University of Bremen to DIE.
+        - Multiple collaborative articles in progress with Prof. Dr. Philip Manow, Dr. Nate Breznau, Prof. Dr. Patrick Dumont, and others.
+        - Co-author of a contribution to the accepted special issue <em>The Role of Multiverse Analysis in Statistical Modelling and Applications</em> in <em>Advances in Statistical Analysis</em> (AStA), 2026.
+        - Two journal articles accepted for publication in <em>Political Science Research and Methods</em> and <em>Advances in Methods and Practices in Psychological Science</em>.
+    - title: Full-time Doctoral Researcher
       institution: University of Bremen, Germany
-      year: 05/2023 – 10/2025
+      year: 05/2023 – 10/2024
       description:
-        - "DFG-funded META-REP program. Project: <em>The Role of Theory in Understanding and Resolving the Reliability Crisis</em>, led by Dr. Nate Breznau."
-        - "First author and maintainer of the <a href='https://github.com/hungnguyen167/theoRy' target='_blank'>theoRy</a> package in R."
-        - Co-authored papers in <em>PNAS</em> and <em>Royal Society Open Science</em>.
+        - DFG-funded META-REP scientific program, project <em>The Role of Theory in Understanding and Resolving the Reliability Crisis</em>, led by Dr. Nate Breznau.
+        - First author and maintainer of the <a href="https://github.com/hungnguyen167/theoRy">theoRy</a> package in R.
+        - Research in metascience and replicability, in collaboration with research groups inside and outside the META-REP program.
+        - Co-authored papers appearing in <em>Proceedings of the National Academy of Sciences</em> and <em>Royal Society Open Science</em>.
         - Contributed to the research proposal for the second funding phase of META-REP (2025–2028).
-    - title: Doctoral Researcher
+    - title: Part-time Doctoral Researcher
       institution: University of Bremen, Germany
       year: 09/2019 – 04/2023
       description:
-        - "DFG-funded project: <em>The Reciprocal Relationship of Public Opinion and Social Policy</em>, led by Dr. Nate Breznau."
-        - First author of one chapter in <em>Social Policy Review 33</em>.
-        - Co-authored one paper in <em>Journal of European Social Policy</em> and several working papers.
+        - DFG-funded project <em>The Reciprocal Relationship of Public Opinion and Social Policy</em>, led by Dr. Nate Breznau.
+        - First author of a chapter in <em>Social Policy Review 33</em>.
+        - Co-authored a paper in the <em>Journal of European Social Policy</em> and several working papers.
+        - Developed skills in R, Python, statistics, machine learning, and deep learning with a focus on NLP.
 
-- title: Open Source Projects
+- title: Education
   type: time_table
   contents:
-    - title: "<a href='https://github.com/hungnguyen167/theoRy' target='_blank'>theoRy</a>"
-      year: 2023 – present
-      description: R package for theory-as-data meta-analysis, developed for the META-REP program.
-    - title: "<a href='https://github.com/hungnguyen167/ContextScale' target='_blank'>ContextScale</a>"
-      year: 2023 – present
-      description: Transformer-based framework for measuring multidimensional party positions from political text.
+    - title: Doctor of Philosophy in Political Science
+      institution: University of Bremen, Bremen International Graduate School of Social Sciences (BIGSSS), Germany
+      year: 09/2019 – 03/2025
+      description:
+        - "Thesis: <em>Party Positioning Space: A Comprehensive Framework for Understanding Multidimensional Policy-Making Dynamics</em>."
+        - title: Supervisors
+          contents:
+            - Prof. Dr. Philip Manow, University of Siegen
+            - Dr. Nate Breznau, Deutsches Institut für Erwachsenenbildung
+            - Asst. Prof. Dr. Stefan Müller, University College Dublin
+        - title: Other examiners
+          contents:
+            - Prof. Dr. Sebastian Haunss, SOCIUM, University of Bremen
+            - Prof. Dr. Sophia Hunger, SOCIUM, University of Bremen
+            - Asst. Prof. Dr. Hauke Licht, University of Innsbruck
+    - title: M.A./M.Sc., European Studies (dual degree, 120 ECTS)
+      institution: "Europa Universität Flensburg, Germany & University of Southern Denmark, Denmark"
+      year: 09/2016 – 07/2018
+      description:
+        - "Thesis: <em>Export- or consumption-led growth: A statistical analysis of how much the government orientation matters</em>."
+        - "Thesis grade: 1.3/5.0 (German system). Total grade: 1.6/5.0 (German system)."
+        - title: Supervisors
+          contents:
+            - Prof. Dr. Ulrich Glassmann, Europa Universität Flensburg
+            - Prof. Dr. Gerd Grözinger, Europa Universität Flensburg
+    - title: B.A., International Relations (major in International Economics)
+      institution: Ho Chi Minh City University of Social Sciences and Humanities (USSH), Vietnam
+      year: 09/2011 – 09/2015
+      description:
+        - "Final grade: 8.02/10 (Very good)."
 
-- title: Selected Skills
+- title: Selected Publications and Working Papers
   type: nested_list
   contents:
-    - title: Programming
+    - title: Published journal articles and book chapters
       items:
-        - "R (advanced): package development, data processing, statistical modelling, text analysis, visualisation"
-        - "Python (advanced): machine learning, deep learning, NLP (numpy, pandas, pytorch, transformers)"
-        - "Other: MATLAB, Mplus, Stata, SPSS, SQL"
-    - title: Statistics &amp; Machine Learning
+        - >-
+          Breznau, Nate, Eike Mark Rinke, Alexander Wuttke, Hung H. V. Nguyen et al. (2022). Observing Many Researchers Using the Same Data and Hypothesis Reveals a Hidden Universe of Uncertainty. <em>Proceedings of the National Academy of Sciences</em>, 119(44), e2203150119. <a href="https://doi.org/10.1073/pnas.2203150119">DOI</a>.
+        - >-
+          Breznau, Nate, Eike Mark Rinke, Alexander Wuttke et al. (2025). The Reliability of Replications: A Study in Computational Reproductions. <em>Royal Society Open Science</em>, 12(3), 241038. <a href="https://doi.org/10.1098/rsos.241038">DOI</a>.
+        - >-
+          Breznau, Nate, Lisa Heukamp, Hung H. V. Nguyen, and Tom Knuf (2024). The Moderating Role of Government Heuristics in Public Preferences for Redistribution. <em>Journal of European Social Policy</em>. <a href="https://doi.org/10.1177/09589287241290742">DOI</a>.
+        - >-
+          Breznau, Nate, and Hung H. V. Nguyen (2026). An Introduction to Generative Artificial Intelligence for Academics [version 2; peer review: 2 approved]. <em>F1000Research</em>, 14, 655. <a href="https://doi.org/10.12688/f1000research.166513.2">DOI</a>.
+        - >-
+          Short, Cassie Ann, Nate Breznau, Maria Bruntsch et al. (2026). Multicurious: A Multidisciplinary Guide to Multiverse Analysis. <em>Advances in Methods and Practices in Psychological Science</em>, 9(2), 25152459261434881. <a href="https://doi.org/10.1177/25152459261434881">DOI</a>.
+        - >-
+          Nguyen, Hung H. V., Nate Breznau, and Lisa Heukamp (2021). Locked Down or Locked In? Institutionalised Public Preferences and Pandemic Policy Feedback in 32 Countries. In <em>Social Policy Review 33</em>, 5–28. Policy Press. <a href="https://doi.org/10.51952/9781447359739.ch001">DOI</a>.
+    - title: Working papers and work in progress
       items:
-        - Structural Equation Modelling, Multilevel Modelling, Generalised Linear Models, Bayesian statistics
-        - Time series analysis (ARIMA intervention analysis)
-        - Machine learning fundamentals; Natural Language Processing (CS224N, Stanford)
-        - Transformer-based architectures and Large Language Models
-    - title: Research Areas
+        - >-
+          Nguyen, Hung H. V. A Sentiment-Based Approach to Measuring Multidimensional Party Positions Using Transformer. Conditionally accepted for publication in <em>Political Science Research and Methods</em>, pending replication check.
+        - >-
+          Breznau, Nate, and Hung H. V. Nguyen (2024). Enter the Theory Multiverse: Economizing Theory Development Through Meta-Analysis of Theories-as-Data. Work in progress; accepted for publication in a special issue of <em>Advances in Statistical Analysis</em>. <a href="https://doi.org/10.31235/osf.io/4dbau">Preprint</a>.
+        - >-
+          Breznau, Nate, and Hung H. V. Nguyen (2025). The Use of Public Opinion in Policymaking: German Bundestag Debates, 1991–2017. Preprint, SocArXiv; currently under review in <em>Social Science Computer Review</em>. <a href="https://doi.org/10.31235/osf.io/am34b_v1">Preprint</a>.
+        - >-
+          Nguyen, Hung H. V., and Philip Manow. Texts, Voters, Experts—Differing Assessments of the Socio-Economic Position of Radical-Right Parties. Work in progress.
+        - >-
+          Nguyen, Hung H. V. Making Codebooks Comparable: A Computational Framework for Harmonizing Qualitative Text Classifications. Work in progress.
+    - title: Full publication list
       items:
-        - Computational social science, political methodology
-        - Party politics, public opinion, public policy
-        - Meta-science, replicability, multiverse analysis
-        - AI safety and ethics
+        - <a href="/publications/">See the publications page</a> for the complete bibliography.
 
-- title: Conference Presentations
+- title: Professional Skills
+  type: nested_list
+  contents:
+    - title: Language skills
+      items:
+        - Vietnamese — native
+        - English — C2 (fluent)
+        - German — B1 (intermediate)
+    - title: Programming skills
+      items:
+        - R — capable of designing R packages, including the <a href="https://github.com/hungnguyen167/theoRy">theoRy</a> package; comfortable with data-processing, statistical, text-analysis, and visualisation libraries.
+        - Python — advanced experience in machine learning, NLP, statistical analysis, and reproducible research workflows; comfortable with NumPy, pandas, PyTorch, transformers, scikit-learn, and Jupyter-based pipelines.
+        - Experienced in building modular code, custom functions and classes, model-evaluation workflows, and AI-assisted research pipelines for large-scale text analysis.
+        - "Other: MATLAB, Mplus, Stata, SPSS, and SQL; able to read and write code in these languages."
+    - title: Statistical analysis, machine learning, and NLP
+      items:
+        - Structural Equation Modelling, Multilevel Modelling, Generalized Linear Models, Probability, and Bayesian statistics.
+        - Time-series analysis, including ARIMA intervention analysis.
+        - NLP and Transformer-based models for sequence-level text classification, political text scaling, model evaluation, and cross-domain generalisation.
+        - Large-scale political text and social-media corpora, LLM-assisted workflows, and benchmarking computational models for social science applications.
+        - Completed Stanford’s CS224N Natural Language Processing course.
+
+- title: Conference Participation
   type: time_table
   contents:
     - title: European Consortium for Political Research (ECPR) General Conference
       year: 2021, 2022, 2024
       description:
-        - Paper presenter (2021 virtual, 2022, 2024)
+        - Paper presenter (virtual in 2021; 2022 and 2024).
     - title: American Political Science Association (APSA) General Conference
       year: 2022
       description:
-        - Paper presenter (virtual)
+        - Paper presenter (virtual).
     - title: Midwest Political Science Association (MPSA) General Conference
       year: 2023
       description:
-        - Paper presenter
-    - title: "Conference on Quantitative and Computational Analysis of Textual Data (COMPTEXT)"
+        - Paper presenter.
+    - title: Doctoral Conference on the Social and Political Constitution of the Economy (IMPRS)
+      year: 2021
+      description:
+        - Paper presenter.
+    - title: Conference on the Quantitative and Computational Analysis of Textual Data (COMPTEXT)
       year: 2024
       description:
-        - Paper presenter/discussant
+        - Paper presenter and discussant.
     - title: MZES-DVPW Methods Conference
       year: 2025
       description:
-        - Paper presenter/discussant
-    - title: "Doctoral Conference on the Social and Political Constitution of the Economy (IMPRS)"
-      year: 2021
-      description:
-        - Paper presenter
+        - Paper presenter and discussant.
 
-- title: Teaching &amp; Public Engagement
+- title: Public Talks
   type: list
   contents:
-    - "<a href='https://www.youtube.com/watch?v=k2bhS7LZyAc' target='_blank'>Online guest lecture</a> on Replication Studies and the Reliability Crisis in Science at the Ho Chi Minh City University of Economics."
-    - "Introductory talk on neural networks, machine learning, and NLP at the Deutsches Institut für Erwachsenenbildung."
-    - "<a href='https://creators.spotify.com/pod/profile/ccs-pod/episodes/aBitOfCCS-on-neural-network-for-scaling-party-positions-with-Hung-H-V--Nguyen-hosted-by-Jana-Bernhard-Harrer-e2uvvcv' target='_blank'>Podcast appearance</a> on #aBitOfCCS — neural network methods for scaling party positions."
+    - Appeared on the <a href="https://creators.spotify.com/pod/profile/ccs-pod/episodes/aBitOfCCS-on-neural-network-for-scaling-party-positions-with-Hung-H-V--Nguyen-hosted-by-Jana-Bernhard-Harrer-e2uvvcv">#aBitOfCCS</a> podcast about neural-network methods for scaling party positions.
+    - Gave an introductory talk on neural networks, machine learning, and natural language processing at the Deutsches Institut für Erwachsenenbildung.
 
 - title: Peer Review
   type: list
   contents:
-    - "<em>Nature</em>, <em>Political Analysis</em>, <em>Social Policy and Administration</em>, <em>Evaluation Review</em>, <em>International Journal of Sociology</em>, <em>International Journal of Comparative Sociology</em>"
-
-- title: Other Interests
-  type: list
-  contents:
-    - General science and technology, gaming
+    - Reviewed for <em>Nature</em>, <em>Political Analysis</em>, <em>Social Policy and Administration</em>, <em>Evaluation Review</em>, <em>International Journal of Sociology</em>, and <em>International Journal of Comparative Sociology</em>.

@@ -6,13 +6,14 @@ subtitle: Computational Social Science &bull; Political Methodology &bull; Party
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: true # crops the image to make it circular
+  image: profile.jpg
+  image_circular: false
+  alt: Portrait of Hung Hoang Viet Nguyen outdoors
   more_info: >
     <p>Postdoctoral Researcher</p>
     <p><a href="https://www.die-bonn.de" target="_blank">Deutsches Institut für Erwachsenenbildung (DIE)</a></p>
     <p>Bergisch Gladbach, Germany</p>
-    <p><a href="mailto:hung.nguyen@die-bonn.de">hung.nguyen@die-bonn.de</a></p>
+    <p><a href="mailto:hunghvnguyen@gmail.com">hunghvnguyen@gmail.com</a></p>
 
 news: true # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"

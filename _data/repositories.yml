@@ -1,8 +1,9 @@
-github_users:
-  - hungnguyen167
-
-repo_description_lines_max: 2
-
-github_repos:
-  - hungnguyen167/theoRy
-  - hungnguyen167/ContextScale
+repositories:
+  - name: theoRy
+    url: https://github.com/hungnguyen167/theoRy
+    description: An R app and package for visualizing and analyzing theory pathways through theory-as-data multiverse analysis.
+    project_description: An open research software project for studying how theoretical choices shape empirical conclusions through theory-as-data multiverse analysis.
+  - name: ContextScale
+    url: https://github.com/hungnguyen167/ContextScale
+    description: A transformer-based framework for measuring multidimensional party positions from political text with uncertainty-aware model evaluation.
+    project_description: A research software project for evaluating transformer-based measurement of multidimensional party positions across political text.

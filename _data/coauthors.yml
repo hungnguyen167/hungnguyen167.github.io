@@ -1,30 +1,23 @@
 "breznau":
   - firstname: ["Nate", "N.", "Nathan"]
-    url: https://nate9j.github.io/
 
 "rinke":
   - firstname: ["Eike Mark", "E. M.", "Eike"]
-    url: https://scholar.google.com/citations?user=eike-rinke
 
 "wuttke":
   - firstname: ["Alexander", "A."]
-    url: https://www.alexanderwuttke.com/
 
 "heukamp":
   - firstname: ["Lisa", "L."]
-    url: https://scholar.google.com/citations?user=heukamp-lisa
 
 "knuf":
   - firstname: ["Tom", "T."]
-    url: https://scholar.google.com/citations?user=knuf-tom
 
 "short":
   - firstname: ["Cassie Ann", "Cassie", "C. A.", "C."]
-    url: https://scholar.google.com/citations?user=short-cassie
 
 "manow":
   - firstname: ["Philip", "P."]
-    url: https://www.uni-siegen.de/phil/politikwissenschaft/manow/
 
 "mueller":
   - firstname: ["Stefan", "S."]

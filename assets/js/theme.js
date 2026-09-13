@@ -217,7 +217,14 @@ let determineThemeSetting = () => {
 
 // Determine the computed theme, which can be "dark" or "light". If the theme setting is
 // "system", the computed theme is determined based on the user's system preference.
+// When dark mode is disabled globally (enable_darkmode=false), always return "light".
 let determineComputedTheme = () => {
+  // Config bridge: when dark mode is disabled (window.__enableDarkMode is false, or
+  // unset), pin to light. This is the single point every theme-aware widget (giscus,
+  // mermaid, echarts/vega, diff2html, CV table, search) reads from.
+  if (!window.__enableDarkMode) {
+    return "light";
+  }
   let themeSetting = determineThemeSetting();
   if (themeSetting == "system") {
     const userPref = window.matchMedia;
@@ -232,6 +239,15 @@ let determineComputedTheme = () => {
 };
 
 let initTheme = () => {
+  // Dark mode disabled: pin the document to the light theme and skip the interactive
+  // theme logic (no toggle button, no system-preference listener). Widgets read the
+  // pinned "light" value from determineComputedTheme().
+  if (!window.__enableDarkMode) {
+    document.documentElement.setAttribute("data-theme-setting", "light");
+    document.documentElement.setAttribute("data-theme", "light");
+    return;
+  }
+
   let themeSetting = determineThemeSetting();
 
   setThemeSetting(themeSetting);
