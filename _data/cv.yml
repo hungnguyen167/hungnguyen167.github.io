@@ -32,12 +32,18 @@
   contents:
     - title: Postdoctoral Researcher
       institution: Deutsches Institut für Erwachsenenbildung (DIE), Germany
-      year: 11/2024 – present
+      year: 11/2026 – present
+      description:
+        - DFG-funded project <a href="https://www.die-bonn.de/en/research/projects/dipa-ai/">DiPA-AI</a> (<em>Expansion and Optimisation of the Digital Programme Archive of German Adult Education Centres for AI-Supported Research</em>), 11/2026 – 10/2028.
+        - Research associate working on AI-supported processing, semantic annotation, and LLM-based access to the Digital Programme Archive (DiPA) of German adult education centres.
+    - title: Postdoctoral Researcher
+      institution: Deutsches Institut für Erwachsenenbildung (DIE), Germany
+      year: 11/2024 – 10/2026
       description:
         - DFG-funded META-REP scientific program; the project moved with the principal investigator from the University of Bremen to DIE.
         - Multiple collaborative articles in progress with Prof. Dr. Philip Manow, Dr. Nate Breznau, Prof. Dr. Patrick Dumont, and others.
-        - Co-author of a contribution to the accepted special issue <em>The Role of Multiverse Analysis in Statistical Modelling and Applications</em> in <em>Advances in Statistical Analysis</em> (AStA), 2026.
-        - Two journal articles accepted for publication in <em>Political Science Research and Methods</em> and <em>Advances in Methods and Practices in Psychological Science</em>.
+        - Co-author of a contribution under review for the special issue <em>The Role of Multiverse Analysis in Statistical Modelling and Applications</em> in <em>Advances in Statistical Analysis</em> (AStA), 2026.
+        - Journal articles published in <em>Political Science Research and Methods</em> (sole author) and <em>Advances in Methods and Practices in Psychological Science</em>.
     - title: Full-time Doctoral Researcher
       institution: University of Bremen, Germany
       year: 05/2023 – 10/2024
@@ -106,15 +112,17 @@
         - >-
           Short, Cassie Ann, Nate Breznau, Maria Bruntsch et al. (2026). Multicurious: A Multidisciplinary Guide to Multiverse Analysis. <em>Advances in Methods and Practices in Psychological Science</em>, 9(2), 25152459261434881. <a href="https://doi.org/10.1177/25152459261434881">DOI</a>.
         - >-
+          Nguyen, Hung H. V. (2026). A Sentiment-Based Approach to Measuring Multidimensional Party Positions Using Transformer. <em>Political Science Research and Methods</em>, FirstView, 1–17. Open access. <a href="https://doi.org/10.1017/psrm.2026.10145">DOI</a>.
+        - >-
           Nguyen, Hung H. V., Nate Breznau, and Lisa Heukamp (2021). Locked Down or Locked In? Institutionalised Public Preferences and Pandemic Policy Feedback in 32 Countries. In <em>Social Policy Review 33</em>, 5–28. Policy Press. <a href="https://doi.org/10.51952/9781447359739.ch001">DOI</a>.
     - title: Working papers and work in progress
       items:
         - >-
-          Nguyen, Hung H. V. A Sentiment-Based Approach to Measuring Multidimensional Party Positions Using Transformer. Conditionally accepted for publication in <em>Political Science Research and Methods</em>, pending replication check.
-        - >-
-          Breznau, Nate, and Hung H. V. Nguyen (2024). Enter the Theory Multiverse: Economizing Theory Development Through Meta-Analysis of Theories-as-Data. Work in progress; accepted for publication in a special issue of <em>Advances in Statistical Analysis</em>. <a href="https://doi.org/10.31235/osf.io/4dbau">Preprint</a>.
+          Breznau, Nate, and Hung H. V. Nguyen (2026). Metatheoretical Multiverse Analysis: Improving the Reliability of Research with Theories-as-Data. Under review for a special issue of <em>Advances in Statistical Analysis</em>. <a href="https://arxiv.org/abs/2609.09190">Preprint (arXiv)</a>.
         - >-
           Breznau, Nate, and Hung H. V. Nguyen (2025). The Use of Public Opinion in Policymaking: German Bundestag Debates, 1991–2017. Preprint, SocArXiv; currently under review in <em>Social Science Computer Review</em>. <a href="https://doi.org/10.31235/osf.io/am34b_v1">Preprint</a>.
+        - >-
+          Winkler, Renan S., and Hung H. V. Nguyen (2026). ‘Neutral’ Ground or Party Ground? Right-Wing Populism and the Subnational Politics of Adult Education in Germany. Preprint, SocArXiv. <a href="https://doi.org/10.31235/osf.io/26gj5_v1">Preprint</a>.
         - >-
           Nguyen, Hung H. V., and Philip Manow. Texts, Voters, Experts—Differing Assessments of the Socio-Economic Position of Radical-Right Parties. Work in progress.
         - >-
