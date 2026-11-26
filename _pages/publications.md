@@ -15,6 +15,18 @@ nav_order: 2
 
 <div class="publications">
 
-{% bibliography %}
+<h2>Published</h2>
+
+<h3>Journal Articles</h3>
+
+{% bibliography --query @article %}
+
+<h3>Book Chapters</h3>
+
+{% bibliography --query @incollection %}
+
+<h2>Working Papers / Under Review</h2>
+
+{% bibliography --query @unpublished %}
 
 </div>
